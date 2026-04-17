@@ -21,7 +21,7 @@ This submission analyzes the provided hotel pricing dataset (2012–2016) and an
 
 ## How to Run
 
-1. Clone the repository or extract the ZIP
+1. Clone the repository / extract the .zip file of repo
 2. Create a virtual environment
 3. Install dependencies:
 
